@@ -3,8 +3,8 @@ The top level channels report creates a snapshot performance report for each mar
 
 Fields include:
 * Description of the channel
-* Page Views (count)
-* Sessions (count)
+* [Page Views](https://github.com/michaeltheweber/Click360Documentation/wiki/Page-Views) (count)
+* [Sessions](https://github.com/michaeltheweber/Click360Documentation/wiki/Session) (count)
 * Distinct Visitors (count)
 * New Leads (count)
 * New Opportunities (count)
