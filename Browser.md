@@ -1,0 +1,1 @@
+A browser is the software a person uses to view a website.
